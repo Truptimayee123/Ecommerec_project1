@@ -1,0 +1,2 @@
+Products in cart: 3
+India already populated in textbox
